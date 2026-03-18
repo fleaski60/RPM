@@ -38,7 +38,6 @@ namespace Computer
         public Computer DeepCopy()
         {
             Computer clone = (Computer)this.MemberwiseClone();
-            // Явно создаем новый список и копируем в него элементы
             clone.AdditionalComponents = new List<string>(this.AdditionalComponents);
             return clone;
         }
